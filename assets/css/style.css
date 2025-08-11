@@ -1,0 +1,202 @@
+/*GERAL*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat";
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-image: url(../img/polka-dots.svg);
+}
+
+h1, h2, h3, h4, h5, h6, p{
+    color: #fff;
+}
+
+#spaceMenu{
+    padding: 2.9rem;
+    background-color: #fff;
+    width: 100%;
+}
+
+/*MENU*/
+#menu{
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+}
+
+#menu figure{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: #0cc0df;
+    padding: 0.5rem;
+}
+
+#menu nav{
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem;
+    background-color: #ffbd59;
+}
+
+#menu img{
+    width: 5rem;
+}
+
+#menu a{
+    text-decoration: none;
+    color: #af4c0f;
+    margin: auto 1rem;
+}
+
+#menu a:hover{
+    color: #0cc0df;
+}
+
+/*CAPA*/
+#capa{
+    width: 100%;
+    height: 38rem;
+    background-image: url(../img/imgbg.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center center;
+    background-size: cover;
+}
+
+
+/*SOBRE*/
+#sobre{
+    display: flex;
+}
+
+#sobre #descriçãoSobre{
+    margin: 8rem;
+}
+
+#sobre h2{
+    font-size: 72px;
+}
+
+#sobre p{
+    font-size: 24px;
+}
+
+#sobre img{
+    width: 25rem;
+    margin: 8rem;
+}
+
+/*NOSSAS LOJAS*/
+#lojas{
+    background-color: #af4c0f;
+    padding: 4rem;
+}
+
+#nossasLojas{
+    display: flex;
+    justify-content: center;
+}
+
+#tituloLojas{
+    text-align: center;
+    padding-top: 4rem;
+    font-size: 36px;
+}
+
+.lojas img{
+    width: 15rem;
+}
+
+.lojas img:hover{
+    transition: all 300ms ease-in-out;
+    transform: scale(1.1);
+}
+
+.lojas{
+    text-align: center;
+    margin: 4rem;
+}
+
+.lojas h3{
+    margin: 1rem;
+}
+
+.lojas p{
+    margin-bottom: 2rem;
+}
+
+/*TRABALHE CONOSCO*/
+#trabalheConosco{
+    padding: 4rem;
+}
+
+#formTrabalheConosco{
+    display: flex;
+    flex-direction: column;
+    margin: 3rem;
+}
+
+#formTrabalheConosco p{
+    margin-bottom: 2rem;
+}
+
+#formTrabalheConosco p input{
+    border: none;
+}
+
+#descricaoTrabalheConosco{
+    margin-top: 5rem;
+}
+
+#trabalheConosco h2, p{
+    text-align: center;
+}
+
+#trabalheConosco h2{
+    font-size: 36px;
+}
+
+#trabalheConosco p{
+    font-size: 24px;
+}
+
+.input{
+    height: 2rem;
+    width: 15rem;
+}
+
+#btn{
+    height: 2rem;
+    width: 15rem;
+}
+
+#btn:hover{
+    cursor: pointer;
+    background-color: #af4c0f;
+    color: #fff;
+}
+
+/*RODAPÉ*/
+#footer{
+    background-color: #af4c0f;
+    text-align: center;
+    padding: 1rem;
+}
+
+#footer a{
+    color: #ffbd59;
+    text-decoration: none;
+}
+
+#footer a:hover{
+    color: #0cc0df;
+}
